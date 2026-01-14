@@ -2,6 +2,13 @@
 
 This project explores the evolution of soft robots using the [EvoGym](https://github.com/EvolutionGym/evogym) simulation environment. It implements and compares different evolutionary algorithms to optimize robot morphology and control for locomotion tasks.
 
+
+## 
+
+![Best MAP-Elites Robot](results/map_elites_experiment/best_robot_video.gif)
+
+## 
+
 ## Algorithms Implemented
 
 The project features three distinct evolutionary strategies:
